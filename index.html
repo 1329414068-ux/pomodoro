@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="mode-tabs">
+      <button class="mode-tab active" data-mode="work">Work</button>
+      <button class="mode-tab" data-mode="shortBreak">Short Break</button>
+      <button class="mode-tab" data-mode="longBreak">Long Break</button>
+    </div>
+
+    <div class="timer-ring">
+      <svg viewBox="0 0 200 200">
+        <circle class="ring-bg" cx="100" cy="100" r="88" />
+        <circle class="ring-progress" cx="100" cy="100" r="88" />
+      </svg>
+      <div class="timer-text">
+        <span class="time-display">25:00</span>
+      </div>
+    </div>
+
+    <div class="session-dots" id="sessionDots">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-primary" id="btnStart">Start</button>
+      <button class="btn btn-ghost" id="btnReset">Reset</button>
+      <button class="btn btn-ghost" id="btnSkip">Skip</button>
+    </div>
+
+    <div class="footer">
+      <label class="pin-toggle">
+        <input type="checkbox" id="pinToggle">
+        <span>Always on top</span>
+      </label>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
